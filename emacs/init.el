@@ -9,6 +9,7 @@
       server-client-instructions nil
       ring-bell-function 'ignore
       make-backup-files nil
+	  enable-recursive-minibuffers t
       gc-cons-threshold (* 100 1024 1024)
       read-process-output-max (* 1024 1024))
 
